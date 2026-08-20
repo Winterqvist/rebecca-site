@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "openrouter": {
+      "api": "openai",
+      "name": "OpenRouter",
+      "env": ["OPENROUTER_API_KEY"],
+      "options": {
+        "apiKey": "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",
+        "baseURL": "https://openrouter.ai/api/v1"
+      }
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k2"
+}
